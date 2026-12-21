@@ -1,0 +1,20 @@
+[
+  {
+    "complete_cycles": "4",
+    "sleep_duration_min": "360",
+    "total_bed_time_with_15m_onset_min": "375",
+    "hours_asleep": "6.0"
+  },
+  {
+    "complete_cycles": "5",
+    "sleep_duration_min": "450",
+    "total_bed_time_with_15m_onset_min": "465",
+    "hours_asleep": "7.5"
+  },
+  {
+    "complete_cycles": "6",
+    "sleep_duration_min": "540",
+    "total_bed_time_with_15m_onset_min": "555",
+    "hours_asleep": "9.0"
+  }
+]

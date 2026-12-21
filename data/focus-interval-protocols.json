@@ -1,0 +1,20 @@
+[
+  {
+    "protocol_name": "Pomodoro",
+    "work_minutes": "25",
+    "break_minutes": "5",
+    "best_use_case": "Overcoming initial resistance on routine or admin tasks"
+  },
+  {
+    "protocol_name": "DeskTime_52_17",
+    "work_minutes": "52",
+    "break_minutes": "17",
+    "best_use_case": "Sustained knowledge work with frequent resets"
+  },
+  {
+    "protocol_name": "Ultradian_90_20",
+    "work_minutes": "90",
+    "break_minutes": "20",
+    "best_use_case": "Deep analytical creative or engineering blocks"
+  }
+]
